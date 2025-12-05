@@ -1,1 +1,9 @@
-"#include <iostream>"   # 快速创建一个文件
+#include<iostream>
+using namespace std;
+int main() {
+	cout << 1 << endl;
+	cout << 1 << endl;
+	cout << 1 << endl;
+	cout << 1 << endl;
+	return 0;
+}
